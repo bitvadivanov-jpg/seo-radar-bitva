@@ -3,7 +3,7 @@
   "site": "битвадиванов.рф",
   "provider": "Яндекс Вебмастер",
   "position_type": "average_show_position",
-  "updated_at": "2026-12-03T04:51:54+00:00",
+  "updated_at": "2026-12-04T05:52:04+00:00",
   "status": "ok",
   "keywords": [
     {
@@ -5345,8 +5345,8 @@
     }
   ],
   "errors": [],
-  "last_attempt_at": "2026-12-03T04:51:38+00:00",
-  "last_success_at": "2026-12-03T04:51:54+00:00",
+  "last_attempt_at": "2026-12-04T05:51:51+00:00",
+  "last_success_at": "2026-12-04T05:52:04+00:00",
   "collection": {
     "successful_requests": 84,
     "total_requests": 84,
