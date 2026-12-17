@@ -3,7 +3,7 @@
   "site": "битвадиванов.рф",
   "provider": "Яндекс Вебмастер",
   "position_type": "average_show_position",
-  "updated_at": "2026-12-16T15:55:40+00:00",
+  "updated_at": "2026-12-17T11:37:25+00:00",
   "status": "ok",
   "keywords": [
     {
@@ -7586,17 +7586,303 @@
       "clicks": 0.0,
       "demand": 0.0,
       "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": 1.0,
+      "impressions": 2.0,
+      "clicks": 0.0,
+      "demand": 2.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "выпускной калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/vypusknoy-kaliningrad"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "где отметить день рождения ребенка калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "игровое шоу калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "игры для компании калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "развлечения для компании калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 1.2,
+      "impressions": 5.0,
+      "clicks": 4.0,
+      "demand": 4.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-12",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": 1.0,
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "demand": 1.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "выпускной калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/vypusknoy-kaliningrad"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "где отметить день рождения ребенка калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "игровое шоу калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "игры для компании калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "развлечения для компании калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 1.0,
+      "impressions": 5.0,
+      "clicks": 2.0,
+      "demand": 5.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-13",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 12.0,
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "demand": 1.0,
+      "url": "/novogodnie-korporativy-2026"
     }
   ],
   "errors": [],
-  "last_attempt_at": "2026-12-16T15:55:23+00:00",
-  "last_success_at": "2026-12-16T15:55:40+00:00",
+  "last_attempt_at": "2026-12-17T11:37:08+00:00",
+  "last_success_at": "2026-12-17T11:37:25+00:00",
   "collection": {
     "successful_requests": 84,
     "total_requests": 84,
-    "current_position_records": 63,
-    "latest_date": "2026-12-11",
-    "latest_position_date": "2026-12-11"
+    "current_position_records": 62,
+    "latest_date": "2026-12-13",
+    "latest_position_date": "2026-12-13"
   },
-  "latest_position_date": "2026-12-11"
+  "latest_position_date": "2026-12-13"
 }
