@@ -3,7 +3,7 @@
   "site": "битвадиванов.рф",
   "provider": "Яндекс Вебмастер",
   "position_type": "average_show_position",
-  "updated_at": "2026-12-28T14:07:33+00:00",
+  "updated_at": "2026-12-29T13:27:55+00:00",
   "status": "ok",
   "keywords": [
     {
@@ -8840,17 +8840,281 @@
       "clicks": 0.0,
       "demand": 1.0,
       "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": 14.0,
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "demand": 1.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 1.0,
+      "impressions": 2.0,
+      "clicks": 1.0,
+      "demand": 2.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 13.0,
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "demand": 2.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-23",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 12.0,
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "demand": 1.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": 1.0,
+      "impressions": 1.0,
+      "clicks": 0.0,
+      "demand": 1.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 11.0,
+      "impressions": 2.0,
+      "clicks": 1.0,
+      "demand": 2.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-24",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "desktop",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "битва диванов калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 2.5,
+      "impressions": 6.0,
+      "clicks": 3.0,
+      "demand": 6.0,
+      "url": "/"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "детский день рождения калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": 13.3,
+      "impressions": 3.0,
+      "clicks": 0.0,
+      "demand": 2.0,
+      "url": "/detskiy-den-rozhdeniya-kaliningrad"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/korporativ-kaliningrad"
+    },
+    {
+      "date": "2026-12-25",
+      "query": "новогодний корпоратив калининград",
+      "region": "10857",
+      "device": "mobile",
+      "position": null,
+      "impressions": 0.0,
+      "clicks": 0.0,
+      "demand": 0.0,
+      "url": "/novogodnie-korporativy-2026"
     }
   ],
   "errors": [],
-  "last_attempt_at": "2026-12-28T14:07:18+00:00",
-  "last_success_at": "2026-12-28T14:07:33+00:00",
+  "last_attempt_at": "2026-12-29T13:27:37+00:00",
+  "last_success_at": "2026-12-29T13:27:55+00:00",
   "collection": {
     "successful_requests": 84,
     "total_requests": 84,
-    "current_position_records": 46,
-    "latest_date": "2026-12-22",
-    "latest_position_date": "2026-12-22"
+    "current_position_records": 39,
+    "latest_date": "2026-12-25",
+    "latest_position_date": "2026-12-25"
   },
-  "latest_position_date": "2026-12-22"
+  "latest_position_date": "2026-12-25"
 }
